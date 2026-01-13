@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { Menu, X } from "lucide-react"
 import { useState } from "react"
 
@@ -27,9 +28,12 @@ export default function Header() {
                         <a href="#" className="text-foreground hover:text-primary transition">
                             Lịch thi
                         </a>
-                        <button className="bg-primary text-white px-6 py-2 rounded-lg font-medium hover:opacity-90 transition">
+                        <Link
+                            href="/login"
+                            className="bg-primary text-white px-6 py-2 rounded-lg font-medium hover:opacity-90 transition"
+                        >
                             Đăng nhập
-                        </button>
+                        </Link>
                     </nav>
 
                     <button className="md:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -48,7 +52,12 @@ export default function Header() {
                         <a href="#" className="text-foreground hover:text-primary transition">
                             Lịch thi
                         </a>
-                        <button className="bg-primary text-white px-6 py-2 rounded-lg font-medium w-full">Đăng nhập</button>
+                        <Link
+                            href="/login"
+                            className="bg-primary text-white px-6 py-2 rounded-lg font-medium w-full text-center"
+                        >
+                            Đăng nhập
+                        </Link>
                     </nav>
                 )}
             </div>
