@@ -1,36 +1,179 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VSTEP Exam - Online Test Platform
 
-## Getting Started
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://vstep-test-frontend.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.0-black)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1-38bdf8)](https://tailwindcss.com/)
 
-First, run the development server:
+> Nền tảng thi thử VSTEP trực tuyến với giao diện mô phỏng 100% thi chính thức
+
+## 🌐 Live Demo
+
+**[https://vstep-test-frontend.vercel.app/](https://vstep-test-frontend.vercel.app/)**
+
+## ✨ Tính năng chính
+
+### 🎯 Hệ thống thi VSTEP hoàn chỉnh
+- **Listening** (47 câu, 3 parts) - Audio player với timeline
+- **Reading** (60 câu, 4 parts) - Passages với multiple choice
+- **Writing** (2 tasks) - Text editor với word counter
+- **Speaking** (3 parts) - Audio recording và playback
+
+### 🔐 Authentication System
+- Đăng nhập / Đăng ký
+- Social login (Google, Facebook)
+- Password visibility toggle
+- Form validation
+
+### 📱 Exam Features
+- ⏱️ Timer đếm ngược cho từng section
+- 📊 Progress tracking (số câu đã trả lời)
+- 🎥 Camera preview và mic test
+- 🔊 Audio player cho Listening
+- ✍️ Word counter cho Writing
+- 🎤 Audio recorder cho Speaking
+- ⚠️ Modal xác nhận khi chuyển section
+- 📱 Responsive design
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ 
+- npm hoặc yarn
+
+### Installation
 
 ```bash
+# Clone repository
+git clone https://github.com/TranVanLuong2508/VSTEP_Test_Frontend.git
+
+# Di chuyển vào thư mục
+cd test-vstep
+
+# Cài đặt dependencies
+npm install
+
+# Chạy development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở [http://localhost:3000](http://localhost:3000) để xem kết quả.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Cấu trúc dự án
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── exam/
+│   │   ├── prepare/      # Trang chuẩn bị thi
+│   │   ├── test/         # Trang thi chính
+│   │   └── results/      # Trang kết quả
+│   ├── login/            # Trang đăng nhập
+│   ├── signup/           # Trang đăng ký
+│   └── page.tsx          # Trang chủ
+├── components/
+│   ├── exam/             # Components cho thi
+│   │   ├── ExamHeader.tsx
+│   │   ├── ExamNavigation.tsx
+│   │   ├── ListeningSection.tsx
+│   │   ├── ReadingSection.tsx
+│   │   ├── WritingSection.tsx
+│   │   └── SpeakingSection.tsx
+│   ├── header.tsx
+│   ├── hero.tsx
+│   └── footer.tsx
+├── data/
+│   └── exam-data.ts      # Data đề thi VSTEP
+├── hooks/
+│   └── useExamState.ts   # Custom hook quản lý state
+├── types/
+│   └── exam.ts           # TypeScript types
+└── utils/
+    └── exam-utils.ts     # Helper functions
+```
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4.1
+- **Icons**: Lucide React
+- **Deployment**: Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📸 Screenshots
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Trang chuẩn bị thi
+- Camera preview
+- Mic test với recording
+- Thông tin thí sinh
 
-## Deploy on Vercel
+### Trang thi
+- Navigation với sections và parts
+- Timer và progress tracking
+- Audio player cho Listening
+- Text editor cho Writing
+- Audio recorder cho Speaking
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Authentication
+- Login page với social login
+- Signup page với form validation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎨 Features Highlights
+
+### Exam Preparation
+- ✅ Camera preview để kiểm tra
+- ✅ Microphone test với ghi âm và nghe lại
+- ✅ Hiển thị cấu trúc bài thi
+- ✅ Thông tin thí sinh
+
+### Exam Interface
+- ✅ Header với timer và progress
+- ✅ Navigation tabs cho sections
+- ✅ Part buttons cho từng phần
+- ✅ Modal xác nhận khi chuyển section
+- ✅ Nút "Lưu bài" và "Tiếp tục"
+
+### Section-specific Features
+- **Listening**: Audio player với play/pause, timeline
+- **Reading**: Passages scrollable với questions
+- **Writing**: Textarea với real-time word counter
+- **Speaking**: Audio recorder với playback
+
+## 🔄 User Flow
+
+1. **Trang chủ** → Click "Vào thi thử miễn phí"
+2. **Preparation** → Camera check, Mic test → Click "NHẬN ĐỀ"
+3. **Exam Test** → Làm bài theo sections → Click "Nộp bài"
+4. **Results** → Xem kết quả
+
+## 📝 Data Structure
+
+Đề thi được tổ chức theo chuẩn VSTEP:
+- **Listening**: 47 câu, 3 parts
+- **Reading**: 60 câu, 4 parts  
+- **Writing**: 2 tasks (120 words, 250 words)
+- **Speaking**: 3 parts (12 phút)
+
+## 🚧 Future Enhancements
+
+- [ ] Backend API integration
+- [ ] Real-time scoring
+- [ ] User dashboard
+- [ ] Exam history
+- [ ] AI-powered feedback
+- [ ] Mobile app
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**Trần Văn Lương**
+- GitHub: [@TranVanLuong2508](https://github.com/TranVanLuong2508)
+
+## 🙏 Acknowledgments
+
+- Next.js team for the amazing framework
+- Vercel for hosting
+- Lucide for beautiful icons
